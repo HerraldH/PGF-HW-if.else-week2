@@ -2,7 +2,7 @@
 # Schrijf een simpele rekenmachine. De gebruiker moet twee getallen en een operatie invoeren.
 # Het programma moet de berekening uitvoeren en het resultaat printen.
 def main():
-    asking_for_input()
+    asking_for_input(0, 0,0)
 
 def asking_for_input(first_number, operation, second_number):
     print("+------------------------------------------+")
@@ -16,6 +16,7 @@ def asking_for_input(first_number, operation, second_number):
     print("+------------------------------------------+")
     print("Input your second number,")
     second_number = input(" > ")
+    return first_number, operation, second_number
 
 
 

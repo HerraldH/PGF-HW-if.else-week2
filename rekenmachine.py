@@ -1,6 +1,28 @@
 
 # Schrijf een simpele rekenmachine. De gebruiker moet twee getallen en een operatie invoeren.
 # Het programma moet de berekening uitvoeren en het resultaat printen.
+def main():
+    asking_for_input()
+
+def asking_for_input(first_number, operation, second_number):
+    print("+------------------------------------------+")
+    print("|                Calculator                |")
+    print("+------------------------------------------+")
+    print("Input your first number,")
+    first_number = input(" > ")
+    print("+------------------------------------------+")
+    print("Input your operation,")
+    operation = input("[+, -, *, /] > ")
+    print("+------------------------------------------+")
+    print("Input your second number,")
+    second_number = input(" > ")
+
+
+
+main()
+
+result = 0
+
 
 # Voorbeeld:
 # Enter the first number: 5.1
